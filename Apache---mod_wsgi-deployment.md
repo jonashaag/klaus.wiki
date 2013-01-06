@@ -1,0 +1,42 @@
+To deploy klaus with mod_wsgi, you'll need to create a small Python script exposing a WSGI `application`. You'll also need to configure Apache so that it uses your script.
+
+Here is a sample WSGI script:
+```
+# -*- coding: UTF-8 -*-
+# wsgi.py
+
+# Optional: if you install klaus in a virtualenv, you need to tell Python 
+# about your environment's site-packages directory
+import site
+site.addsitedir('/path/to/env/lib/python2.7/site-packages')
+
+
+# Your klaus site title. Make sure it's a unicode object if it 
+# contains non-ascii characters
+TITLE = u"My site title"
+
+# A list of paths pointing to your git repositories
+REPOSITORIES = [
+    "/path/to/repo1.git",
+    "/path/to/repo2.git",
+]
+
+# klaus provides a make_app function that creates a WSGI application
+from klaus import make_app
+
+# Create the application
+application = make_app(REPOSITORIES, TITLE)
+```
+
+And here is a sample Apache virtual host configuration:
+```
+<VirtualHost *:80>
+    ServerAdmin admin@example.com
+    ServerName git.example.com
+
+    WSGIScriptAlias / /path/to/wsgi.py  # This should point to your WSGI script
+    WSGIDaemonProcess git.example.com user=www-data processes=2 threads=4 display-name=%{GROUP}
+    WSGIProcessGroup git.example.com
+
+</VirtualHost>
+```
