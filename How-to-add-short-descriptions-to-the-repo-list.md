@@ -2,7 +2,7 @@
 
 <table>
   <tr><th>Before</th><th>After</th></tr>
-  <tr><td>![Before](images/short-description/without.png)</td><td>![After](images/short-description/without.png)</td></tr>
+  <tr><td><img src=images/short-description/without.png></td><td><img src=images/short-description/with.png></td></tr>
 </table>
 
 ## Howto
