@@ -2,7 +2,7 @@ Welcome to the klaus wiki!
 
 ### Miscellaneous
 
-- [Add short descriptions to the repo list page](wiki/Short-descriptions)
+- [Add short descriptions to the repo list page](wiki/How-to-add-short-descriptions-to-the-repo-list)
 
 ### Deployment
 
