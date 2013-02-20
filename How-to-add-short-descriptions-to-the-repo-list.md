@@ -1,8 +1,9 @@
 ## Goal
 
-![Before](images/short-description/without.png)
-
-![After](images/short-description/without.png)
+<table>
+  <tr><th>Before</th><th>After</th></tr>
+  <tr><td>![Before](images/short-description/without.png)</td><td>![After](images/short-description/without.png)</td></tr>
+</table>
 
 ## Howto
 
