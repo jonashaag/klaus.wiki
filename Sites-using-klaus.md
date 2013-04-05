@@ -1,3 +1,3 @@
 * Add your link here
-* [The klaus demo](http://klausdemo.lophus.org)
-* [git.posativ.org](https://git.posativ.org)
+* http://klausdemo.lophus.org
+* https://posativ.org/git
