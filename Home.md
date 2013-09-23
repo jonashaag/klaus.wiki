@@ -7,4 +7,5 @@ Welcome to the klaus wiki!
 
 ### Deployment
 
+- [Chef recipe](https://github.com/cmur2/chef-klaus)
 - [Apache with mod_wsgi](wiki/Apache---mod_wsgi-deployment)
