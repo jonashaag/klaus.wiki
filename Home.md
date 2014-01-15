@@ -1,7 +1,7 @@
 Welcome to the klaus wiki!
 
 ### Howto
-- [Don't have to restart klaus to add a new repo](wiki/Autoreloader)
+- [Add repositories at runtime](wiki/Autoreloader)
 - [Add short descriptions to the repo list page](wiki/How-to-add-short-descriptions-to-the-repo-list)
 
 ### Deployment
