@@ -2,3 +2,5 @@ klaus supports rendering some [markup languages](https://github.com/jonashaag/kl
 
 * Markdown [(example)](http://klausdemo.lophus.org/node/blob/master/CONTRIBUTING.md), `pip install markdown`
 * reStructuredText [(example)](http://klausdemo.lophus.org/klaus-github/blob/master/README.rst), `pip install docutils`
+
+To add your own favorite markup language, simply send a pull request.
