@@ -12,4 +12,4 @@ Welcome to the klaus wiki!
 
 ### Miscellaneous
 - [Sites using klaus](wiki/Sites-using-klaus)
-- [3rd-party port to Django](https://github.com/biern/django-klaus)
+- [Port to Django (3rd-party fork)](https://github.com/biern/django-klaus)
