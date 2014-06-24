@@ -43,5 +43,5 @@ And here is a sample Apache virtual host configuration:
 </VirtualHost>
 ```
 
-### Note
+### Smart HTTP support
 The smarthttp function requires a small change to the apache configuration to properly work. This is due to the fact that mod_wsgi will not send the authentication data to the application to prevent security issues ([see wsgi faq](https://code.google.com/p/modwsgi/wiki/FrequentlyAskedQuestions#Access_Control_Mechanisms)). The can be resolved by adding `WSGIPassAuthorization On` to your virtual host configuration.
