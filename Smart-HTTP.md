@@ -13,6 +13,8 @@ git push http://yourdomain.org/git/demo master
 1. Using the [integrated web server](https://github.com/jonashaag/klaus#using-the-klaus-script): `klaus ... --smarthttp ...`
 2. Using [a "real" web server"](https://github.com/jonashaag/klaus#using-a-real-server): Either set the `KLAUS_USE_SMARTHTTP` environment variable or roll your own version of the `klaus/contrib/wsgi.py` script.
 
+**Apache support:** See [mod_wsgi article](https://github.com/jonashaag/klaus/wiki/Apache---mod_wsgi-deployment#smart-http-support)
+
 ## How to enable push
 For security reasons, `git push`-ing to your Smart HTTP klaus installation works **only** with authentication. This requires that you specify credentials in a `htdigest` file. This may be done using the `htdigest` command line tool:
 
