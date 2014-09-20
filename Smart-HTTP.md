@@ -16,7 +16,7 @@ git push http://yourdomain.org/git/demo master
 **Apache support:** See [mod_wsgi article](https://github.com/jonashaag/klaus/wiki/Apache---mod_wsgi-deployment#smart-http-support)
 
 ## How to enable push
-For security reasons, `git push`-ing to your Smart HTTP klaus installation works **only** with authentication. This requires that you specify credentials in a `htdigest` file. This may be done using the `htdigest` command line tool:
+For security reasons, `git push`-ing to your Smart HTTP klaus installation works **only** with authentication. This requires that you specify credentials in a `htdigest` file. The file may be generated with the `htdigest` command line tool:
 
 ```
 htdigest -c klaus-push-credentials.htdigest youdomain.org yourusername
