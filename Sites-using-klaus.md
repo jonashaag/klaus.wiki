@@ -4,3 +4,4 @@
 * https://posativ.org/git
 * https://git.smeuh.org/
 * https://unrelenting.technology/git
+* https://rattailproject.org/klaus/
