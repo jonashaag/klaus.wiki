@@ -8,10 +8,10 @@ git push http://yourdomain.org/git/demo master
 ```
 
 ## How to enable Smart HTTP mode
-**Note:** Repositories are always **world-readable** when Smart HTTP mode is enabled, i.e. they may be cloned/pulled from without any sort of authentication. Authentication for read access may be implemented on a different level (nginx/Apache/...). (This may change in a future version. See [#88](https://github.com/jonashaag/klaus/issues/88)).
-
 1. Using the [integrated web server](https://github.com/jonashaag/klaus#using-the-klaus-script): `klaus ... --smarthttp ...`
 2. Using [a "real" web server"](https://github.com/jonashaag/klaus#using-a-real-server): Either set the `KLAUS_USE_SMARTHTTP` environment variable or roll your own version of the `klaus/contrib/wsgi.py` script.
+
+**Note:** Repositories are always **world-readable** when Smart HTTP mode is enabled, i.e. they may be cloned/pulled from without any sort of authentication. Authentication for read access may be implemented on a different level (nginx/Apache/...).
 
 **Apache support:** See [mod_wsgi article](https://github.com/jonashaag/klaus/wiki/Apache---mod_wsgi-deployment#smart-http-support)
 
