@@ -2,4 +2,10 @@ This WSGI middleware makes klaus reload itself whenever the contents of a direct
 
 See https://github.com/jonashaag/klaus/blob/master/klaus/contrib/wsgi_autoreload.py
 
-Use these instructions for setup: https://github.com/jonashaag/klaus/blob/master/README.rst#using-a-real-server
+## Example
+
+```
+gunicorn --env KLAUS_SITE_NAME="Klaus Demo" \
+         --env KLAUS_REPOS_ROOT="/path/to/repos_root" \
+         klaus.contrib.wsgi_autoreload
+```
