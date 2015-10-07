@@ -1,7 +1,9 @@
 Starting with version 0.7.0 (not yet released, PR https://github.com/jonashaag/klaus/pull/134), klaus ships with built-in support for [Exuberant Ctags](http://ctags.sourceforge.net/). Once enabled, all symbols in your source code (variable names, function names, …) are hyperlinked to the place of their definition.
 
 ## Setup
-1. Install Exuberant Ctags, e.g. `apt-get install exuberant-ctags` on Debian/Ubuntu/…, `brew install ctags` on Mac OS X
+1. Install Exuberant Ctags:
+   - Debian/Ubuntu/…: `apt-get install exuberant-ctags`
+   - Mac OS X: `brew install ctags`
 2. Install the `python-ctags` package from PyPI: `pip install python-ctags`
 
 ## Usage
