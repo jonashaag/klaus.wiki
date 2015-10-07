@@ -6,6 +6,7 @@ Welcome to the klaus wiki!
 - [Add repositories at runtime](Autoreloader)
 - [Add short descriptions to the repo list page](How-to-add-short-descriptions-to-the-repo-list)
 - [Markup rendering](Markup-rendering)
+- [Ctags support](Enable-ctags-support)
 
 ### Deployment
 
