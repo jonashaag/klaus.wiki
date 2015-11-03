@@ -2,26 +2,34 @@ If you have Apache as a reverse proxy in front of the actual Klaus instance, the
 
 Add the following to the end of your WSGI wrapper to make it pick up the canonical location properties from the environment:
 
-    from werkzeug.contrib.fixers import ProxyFix
-    application = ProxyFix(application.wsgi_app)
+```py
+from werkzeug.contrib.fixers import ProxyFix
+application = ProxyFix(application.wsgi_app)
+```
 
 In addition, the proxy server will need to pass the canonical location properties through to the application.  Set X-Forwarded-For and X-Script-Name for ProxyFix to work. If you e.g. have the following section in your Apache configuration:
 
-    <Location /code>
-       ProxyPass http://klaus.example.com/
-    </Location>
+```apacheconf
+<Location /code>
+   ProxyPass http://klaus.example.com/
+</Location>
+```
 
 Change it to the following to make klaus pick up the correct Canonical URL:
 
-    <Location /code>
-       ProxyPass http://klaus.example.com/
-       ProxyPassReverse http://code.publichost.com/
-       RequestHeader set X-Script-Name /code
-    </Location>
+```apacheconf
+<Location /code>
+   ProxyPass http://klaus.example.com/
+   ProxyPassReverse http://code.publichost.com/
+   RequestHeader set X-Script-Name /code
+</Location>
+```
 
 If HTTPS is provided between the browser and reverse proxy but HTTP is used between the reverse proxy and Klaus (as in the example above), you'll have to add the *X-Scheme* header as well:
 
-    <Location /code>
-       …
-       RequestHeader set X-Scheme https
-    </Location>
+```apacheconf
+<Location /code>
+   …
+   RequestHeader set X-Scheme https
+</Location>
+```
