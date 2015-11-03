@@ -12,6 +12,7 @@ Welcome to the klaus wiki!
 
 - [Chef recipe](https://github.com/cmur2/chef-klaus)
 - [Apache with mod_wsgi](Apache---mod_wsgi-deployment)
+- [Reverse proxy with Apache](Reverse-proxy-with-Apache)
 
 ### Miscellaneous
 - [Sites using klaus](Sites-using-klaus)
