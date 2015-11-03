@@ -1,4 +1,4 @@
-If you have Apache as a reverse proxy in front of the actual Klaus instance, the easiest way to set it up is to run it as a wsgi application and use the ProxyFix() class from werkzeug.
+If you have Apache as a reverse proxy in front of the actual Klaus instance, the easiest way to set it up is to run it as a wsgi application and use the `ProxyFix()` class from [werkzeug](http://werkzeug.pocoo.org/).
 
 Add the following to the end of your WSGI wrapper to make it pick up the canonical location properties from the environment:
 
@@ -17,4 +17,11 @@ Change it to the following to make klaus pick up the correct Canonical URL:
        ProxyPass http://klaus.example.com/
        ProxyPassReverse http://code.publichost.com/
        RequestHeader set X-Script-Name /code
+    </Location>
+
+If HTTPS is provided between the browser and reverse proxy but HTTP is used between the reverse proxy and Klaus (as in the example above), you'll have to add the *X-Scheme* header as well:
+
+    <Location /code>
+       …
+       RequestHeader set X-Scheme https
     </Location>
