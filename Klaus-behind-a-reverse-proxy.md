@@ -1,4 +1,4 @@
-If you have a reverse proxy in front of the actual klaus instance, the easiest way to set it up is to run it as a WSGI application and use the `ProxyFix()` class from [werkzeug](http://werkzeug.pocoo.org/).
+If you have a reverse proxy in front of the actual klaus instance, the easiest way to set it up is to run it as a WSGI application and use [werkzeug's `ProxyFix` class](http://werkzeug.pocoo.org/docs/latest/contrib/fixers/).
 
 Add the following to the end of your WSGI wrapper to make it pick up the canonical location properties from the environment:
 
