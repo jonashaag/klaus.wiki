@@ -10,9 +10,9 @@ Welcome to the klaus wiki!
 
 ### Deployment
 
-- [Chef recipe](https://github.com/cmur2/chef-klaus)
 - [Apache with mod_wsgi](Apache---mod_wsgi-deployment)
 - [Klaus behind a reverse proxy](Klaus-behind-a-reverse-proxy)
+- [Chef recipe](https://github.com/cmur2/chef-klaus) (3rd party)
 
 ### Miscellaneous
 - [Sites using klaus](Sites-using-klaus)
