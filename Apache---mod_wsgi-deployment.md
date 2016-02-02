@@ -1,4 +1,4 @@
-by Alex Marandon ([@amarandon](https://github.com/amarandon))
+Contributed by Alex Marandon ([@amarandon](https://github.com/amarandon))
 
 To deploy klaus with mod_wsgi, you'll need to create a small Python script exposing a WSGI `application`. You'll also need to configure Apache so that it uses your script.
 
