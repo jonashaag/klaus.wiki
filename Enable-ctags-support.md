@@ -1,4 +1,4 @@
-Starting with version 0.7.0 (not yet released, PR https://github.com/jonashaag/klaus/pull/134), klaus ships with built-in support for [Exuberant Ctags](http://ctags.sourceforge.net/). Once enabled, all symbols in your source code (variable names, function names, …) are hyperlinked to the place of their definition.
+klaus ships with built-in support for [Exuberant Ctags](http://ctags.sourceforge.net/). Once enabled, all symbols in your source code (variable names, function names, …) are hyperlinked to the place of their definition.
 
 ## Setup
 1. Install Exuberant Ctags:
