@@ -1,28 +1,13 @@
-If you have a reverse proxy in front of the actual klaus instance, the easiest way to set it up is to run it as a WSGI application and use [werkzeug's `ProxyFix` class](http://werkzeug.pocoo.org/docs/latest/contrib/fixers/).
+If you have a reverse proxy in front of the actual klaus instance, the easiest way to set it up is to use the WSGI application obtained by the `make_app` function (see [Quickstart](https://github.com/jonashaag/klaus/#using-a-real-server)).
 
-Add the following to the end of your WSGI wrapper to make it pick up the canonical location properties from the environment:
-
-```py
-from werkzeug.contrib.fixers import ProxyFix
-application = ProxyFix(application.wsgi_app)
-```
-
-In addition, the proxy server will need to pass the canonical location properties through to the application.  Set *X-Forwarded-For* and *X-Script-Name* for `ProxyFix` to work.  If the proxy functions as a SSL/TLS termination proxy (i.e. HTTPS is provided between the browser and reverse proxy but HTTP is used between the reverse proxy and klaus), you'll have to add the *X-Scheme* header as well.
+If the proxy functions as a SSL/TLS termination proxy (i.e. HTTPS is provided between the browser and reverse proxy but HTTP is used between the reverse proxy and klaus), you'll have to add the *X-Scheme* header.
 
 ## Apache example
-If you e.g. have the following section in your Apache configuration:
+This assumes you want to mount klaus at `http://code.publichost.com/code/`. If you don't use a prefix, you can omit the `X-Script-Name` header.
 
 ```apacheconf
 <Location /code>
-   ProxyPass http://klaus.example.com/
-</Location>
-```
-
-Change it to the following to make klaus pick up the correct Canonical URL:
-
-```apacheconf
-<Location /code>
-   ProxyPass http://klaus.example.com/
+   ProxyPass http://localhost:1337
    ProxyPassReverse http://code.publichost.com/
    RequestHeader set X-Script-Name /code
 </Location>
@@ -36,3 +21,17 @@ For the TLS/SSL termination proxy setup, add the *X-Scheme* header:
    RequestHeader set X-Scheme https
 </Location>
 ```
+
+## Nginx + uWSGI example
+Reference: [uWSGI documentation](http://uwsgi-docs.readthedocs.org/en/latest/Nginx.html#hosting-multiple-apps-in-the-same-process-aka-managing-script-name-and-path-info)
+
+This assumes you want to mount klaus under the `/code` prefix. If you don't use a prefix, you can omit the `mount` option.
+
+```nginx
+location /code/ {
+  include uwsgi_params;
+  uwsgi_pass unix:/path/to/uwsgi.sock;
+}
+```
+
+Use `uwsgi ... --mount /code=/path/to/klaus.wsgi` or add the `mount` option to your uWSGI configuration file.
