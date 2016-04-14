@@ -36,4 +36,4 @@ location /code/ {
 
 Use `uwsgi ... --manage-script-name --mount /code=/path/to/klaus.wsgi` or add the `mount` and `manage-script-name` options to your uWSGI configuration file.
 
-If you want to use klaus at the root of your web server, you can simply run `uwsgi ... --wsgi-file /path/to/klaus.wsgi`
+If you want to use klaus at the root of your web server, you can simply run `uwsgi ... --wsgi-file /path/to/klaus.wsgi`.
