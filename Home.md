@@ -11,7 +11,7 @@ Welcome to the klaus wiki!
 ### Deployment
 
 - [Apache with mod_wsgi](Apache---mod_wsgi-deployment)
-- [Klaus behind a reverse proxy (e.g. Apache, nginx)](Klaus-behind-a-reverse-proxy)
+- [Klaus behind a reverse proxy](Klaus-behind-a-reverse-proxy) (e.g. Apache, nginx with uWSGI)
 - [Chef recipe](https://github.com/cmur2/chef-klaus) (3rd party)
 
 ### Miscellaneous
