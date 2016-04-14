@@ -25,7 +25,7 @@ For the TLS/SSL termination proxy setup, add the *X-Scheme* header:
 ## Nginx + uWSGI example
 Reference: [uWSGI documentation](http://uwsgi-docs.readthedocs.org/en/latest/Nginx.html#hosting-multiple-apps-in-the-same-process-aka-managing-script-name-and-path-info)
 
-This assumes you want to mount klaus under the `/code` prefix. If you don't use a prefix, you can omit the `mount` option.
+This assumes you want to mount klaus under the `/code` prefix.
 
 ```nginx
 location /code/ {
@@ -34,4 +34,6 @@ location /code/ {
 }
 ```
 
-Use `uwsgi ... --mount /code=/path/to/klaus.wsgi` or add the `mount` option to your uWSGI configuration file.
+Use `uwsgi ... --manage-script-name --mount /code=/path/to/klaus.wsgi` or add the `mount` and `manage-script-name` options to your uWSGI configuration file.
+
+If you want to use klaus at the root of your web server, you can simply run `uwsgi ... --wsgi-file /path/to/klaus.wsgi`
