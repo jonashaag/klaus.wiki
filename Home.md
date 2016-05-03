@@ -16,4 +16,5 @@ Welcome to the klaus wiki!
 
 ### Miscellaneous
 - [Sites using klaus](Sites-using-klaus)
+- [`go get` klaus repositories](https://github.com/jonashaag/klaus/pull/161#issuecomment-216035992)
 - [Port to Django](https://github.com/biern/django-klaus) (3rd-party fork, not up to date)
