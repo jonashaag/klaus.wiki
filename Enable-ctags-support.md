@@ -4,7 +4,7 @@ klaus ships with built-in support for [Exuberant Ctags](http://ctags.sourceforge
 1. Install Exuberant Ctags:
    - Debian/Ubuntu/…: `apt-get install exuberant-ctags`
    - Mac OS X: `brew install ctags`
-2. Install the `python-ctags` package from PyPI: `pip install python-ctags`
+2. Install the `python-ctags3` package from PyPI: `pip install python-ctags3`
 
 ## Usage
 In the CLI, ctags support may be activated using `--ctags <policy>`, where `<policy>` allows you to fine-tune for what revisions ctags support should be enabled. The choices are
