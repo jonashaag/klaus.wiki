@@ -21,7 +21,17 @@ For the TLS/SSL termination proxy setup, add the *X-Scheme* header:
    RequestHeader set X-Scheme https
 </Location>
 ```
+## Nginx example
+This assumes you want to mount klaus at `http://code.publichost.com/code/`. If you don't use a prefix, you can omit the `X-Script-Name` header.
 
+```nginx
+location ^~ /code/ {
+    proxy_pass http://localhost:8080/;
+    proxy_pass_request_headers on;
+    proxy_set_header Host code.publichost.com;
+    proxy_set_header X-Script-Name /code;
+}
+```
 ## Nginx + uWSGI example
 Reference: [uWSGI documentation](http://uwsgi-docs.readthedocs.org/en/latest/Nginx.html#hosting-multiple-apps-in-the-same-process-aka-managing-script-name-and-path-info)
 
