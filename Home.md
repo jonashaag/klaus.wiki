@@ -2,7 +2,7 @@ Welcome to the klaus wiki!
 
 ### Howto
 - [Quickstart](https://github.com/jonashaag/klaus/#usage)
-- [Push/pull support](Smart HTTP)
+- [Push/pull support](Smart-HTTP)
 - [Add repositories at runtime](Autoreloader)
 - [Add short descriptions to the repo list page](How-to-add-short-descriptions-to-the-repo-list)
 - [Markup rendering](Markup-rendering)
