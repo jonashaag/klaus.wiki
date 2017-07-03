@@ -15,23 +15,19 @@ Then see [Smart HTTP](https://github.com/jonashaag/klaus/wiki/Smart-HTTP) for ge
 
 To use the wsgi_autoreload from contrib, use this wrapper script with the embedded config:
 ```py
-import os
+from klaus.contrib.wsgi_autoreloading import make_autoreloading_app
 
-config = {
-    "KLAUS_SITE_NAME": "klaus on BMG LABTECH git server",
-    "KLAUS_REPOS_ROOT": "/srv/git/",
-    "KLAUS_CTAGS_POLICY": "tags-and-branches",
-    #"KLAUS_HTDIGEST_FILE": "",
-    #"KLAUS_USE_SMARTHTTP": "",
-    #"KLAUS_REQUIRE_BROWSER_AUTH": "",
-    #"KLAUS_DISABLE_PUSH": "",
-    #"KLAUS_UNAUTHENTICATED_PUSH": "",
-}
-
-for k,v in config.iteritems():
-    os.environ[k] = v
-
-from klaus.contrib.wsgi_autoreload import application
+application = make_autoreloading_app(
+    "/srv/git/", # root directory of your repositories
+    "klaus on BMG LABTECH git server", # site name
+# extra options
+#    ctags_policy="tags-and-branches",
+#    htdigest_file="/path/to",
+#    use_smarthttp=False,
+#    require_browser_auth=False,
+#    disable_push=False,
+#    unauthenticated_push=False,
+)
 ```
 
 ### Custom script
