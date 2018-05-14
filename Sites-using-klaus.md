@@ -5,3 +5,5 @@
 * https://git.smeuh.org/
 * https://unrelenting.technology/git
 * https://rattailproject.org/klaus/
+* https://jelmer.uk/code/
+* https://www.dulwich.io/code/
