@@ -8,3 +8,4 @@
 * https://jelmer.uk/code/
 * https://www.dulwich.io/code/
 * http://private-git-server.ir/code/
+* https://git.s-ol.nu/
