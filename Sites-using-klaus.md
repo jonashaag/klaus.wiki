@@ -9,3 +9,4 @@
 * http://private-git-server.ir/code/
 * https://git.s-ol.nu/
 * https://git.materialfuture.net/
+* https://git.eclecticmedia.space/
