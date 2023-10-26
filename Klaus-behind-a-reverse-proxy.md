@@ -47,3 +47,16 @@ location /code/ {
 Use `uwsgi ... --manage-script-name --mount /code=/path/to/klaus.wsgi` or add the `mount` and `manage-script-name` options to your uWSGI configuration file.
 
 If you want to use klaus at the root of your web server, you can simply run `uwsgi ... --wsgi-file /path/to/klaus.wsgi`.
+
+## Caddy Example
+
+This assumes you want to mount klaus under the `/code/` prefix, and use HTTPS.
+
+```
+handle_path /code/* {
+  reverse_proxy localhost:8080 {
+    header_up X-Script-Name /code
+    header_up X-Forwarded-Proto https
+  }
+}
+```
