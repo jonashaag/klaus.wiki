@@ -29,6 +29,7 @@ location ^~ /code/ {
     proxy_pass http://localhost:8080/;
     proxy_pass_request_headers on;
     proxy_set_header Host code.publichost.com;
+    proxy_set_header X-Forwarded-Proto $scheme;
     proxy_set_header X-Script-Name /code;
 }
 ```
